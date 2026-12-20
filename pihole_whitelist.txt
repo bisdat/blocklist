@@ -4,6 +4,7 @@ cdn.nectar.com
 click.comms.nectar.com
 e.digitalnectar.co.uk
 ifconfig.co
+mobile-data.onetrust.io
 nectar.com
 offerscdn.nectar.com
 prod.offerscdn.nectar.com
