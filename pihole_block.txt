@@ -1,7 +1,6 @@
 ads.huawei.com
 api.luckyorange.com
 api.mouseflow.com
-api.onesignal.com
 app.posthog.com
 app.usercentrics.eu
 browser.sentry-cdn.com
