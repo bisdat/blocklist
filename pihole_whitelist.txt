@@ -22,4 +22,5 @@ remote-data.asnapieu.com
 remote-data.urbanairship.com
 safebrowsing.google.com
 safebrowsing.googleapis.com
+unagi-eu.amazon.com
 www.nectar.com
